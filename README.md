@@ -19,13 +19,18 @@ This repository contains code, notes, and projects from online courses I’ve co
 
 Each folder follows this structure:
 
-/online-courses/
+```
+📁 /online-courses/
 ├── README.md
-├── courses
-│   ├── 01_python_for_every_one(coursera)
-│   │   ├── lesson_1
+├── courses/
+│   ├── 01_python_for_everyone (Coursera)/
+│   │   ├── lesson_1/
+│   │   │   └── homework.py
 │   │   └── README.md
-....
+│   └── 02_cs50p (edX)/
+│       └── ...
+```
+
 ---
 
 Thanks for visiting!
